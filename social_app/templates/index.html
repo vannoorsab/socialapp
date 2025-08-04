@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini Social App</title>
+</head>
+<body>
+    <h1>Post Something!</h1>
+    <form method="post" action="/">
+        <textarea name="content" rows="4" cols="50" placeholder="What's on your mind?"></textarea><br>
+        <input type="submit" value="Post">
+    </form>
+
+    <h2>Feed</h2>
+    {% for post in posts %}
+        <div style="border:1px solid #ccc; padding:10px; margin:10px;">
+            {{ post }}
+        </div>
+    {% endfor %}
+</body>
+</html>
